@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+repro_runs/
+campaign_runs/
+
+# Keep the secondary paper-template checkout out of the public tree.
+iclr2027/
