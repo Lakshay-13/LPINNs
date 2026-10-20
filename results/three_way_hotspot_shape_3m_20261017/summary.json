@@ -1,0 +1,64 @@
+{
+  "status": "completed",
+  "campaign_status": "completed",
+  "completed_jobs": 30,
+  "final_epoch": 3000000,
+  "seeds": [
+    297250832,
+    585931296,
+    318191465,
+    429333165,
+    165896654,
+    101868932,
+    594220141,
+    560392935,
+    23557074,
+    98254887
+  ],
+  "potential_metrics": {
+    "Single Gaussian (K=1)": {
+      "median_rmse_phi_0_to_1p8": 6.153830941484321,
+      "median_rmse_phi_0_to_1p6": 5.3434958213387045,
+      "mean_rmse_phi_0_to_1p8": 12.332813640520284,
+      "mean_rmse_phi_0_to_1p6": 11.127397846222262
+    },
+    "Double Gaussian (K=2)": {
+      "median_rmse_phi_0_to_1p8": 3.538799081614809,
+      "median_rmse_phi_0_to_1p6": 3.2137572084089996,
+      "mean_rmse_phi_0_to_1p8": 3.3622429561878286,
+      "mean_rmse_phi_0_to_1p6": 3.1680025880708436
+    },
+    "Nonlinear hotspot gate": {
+      "median_rmse_phi_0_to_1p8": 1.8090574295995672,
+      "median_rmse_phi_0_to_1p6": 0.46284349358504645,
+      "mean_rmse_phi_0_to_1p8": 1.8080861445007226,
+      "mean_rmse_phi_0_to_1p6": 0.4775879646842337
+    },
+    "validation": {
+      "max_abs_rmse_recalculation_error": 7.675261031181435e-07
+    }
+  },
+  "validation_metrics": {
+    "Single Gaussian (K=1)": {
+      "median_current_unweighted_validation_mse_3m": 1.297225771277746,
+      "median_best_so_far_unweighted_validation_mse_3m": 1.2972711229095109
+    },
+    "Double Gaussian (K=2)": {
+      "median_current_unweighted_validation_mse_3m": 2.8178279730449765,
+      "median_best_so_far_unweighted_validation_mse_3m": 2.8176054492609444
+    },
+    "Nonlinear hotspot gate": {
+      "median_current_unweighted_validation_mse_3m": 3.9693966885222055e-05,
+      "median_best_so_far_unweighted_validation_mse_3m": 3.97334970330121e-05
+    }
+  },
+  "figures": [
+    "validation_mse_trajectories_3m.png",
+    "potential_predictions_3m.png",
+    "per_seed_hotspot_heatmaps_3m_all_methods.pdf"
+  ],
+  "per_seed_heatmap_png_count": 30,
+  "per_seed_heatmap_pdf_pages": 30,
+  "loss_note": "Only saved validation MSE at epochs 50, 100k, 500k, 1M, and 3M is available; per-epoch training-loss traces were not recorded.",
+  "output_dir": "/Users/lakshaychawla/Downloads/NAS/Mtech/MTP/localisation/results/three_way_hotspot_shape_3m_20261017"
+}

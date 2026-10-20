@@ -1,0 +1,247 @@
+{
+  "seeds": [
+    297250832,
+    585931296,
+    318191465,
+    429333165,
+    165896654,
+    101868932,
+    594220141,
+    560392935,
+    23557074,
+    98254887
+  ],
+  "milestones": [
+    100000,
+    500000,
+    1000000,
+    3000000
+  ],
+  "methods": [
+    "gaussian_both",
+    "neural_sigmoid_both",
+    "nonlinear_tanh_sigmoid_both",
+    "sparse_nonlinear_tanh_sigmoid_both"
+  ],
+  "sparse_minus_comparator_paired_differences": {
+    "gaussian_both": {
+      "potential_current_rmse_100pt_0_to_1p8": [
+        {
+          "epoch": 100000,
+          "mean_sparse_minus_comparator": 0.41205118894577025,
+          "sample_sd": 0.3478370509732324,
+          "ci_low": 0.16322355237959835,
+          "ci_high": 0.6608788255119422,
+          "sparse_lower_count": 1
+        },
+        {
+          "epoch": 500000,
+          "mean_sparse_minus_comparator": -0.7256466627120972,
+          "sample_sd": 0.8448323845066469,
+          "ci_low": -1.330003343356591,
+          "ci_high": -0.12128998206760344,
+          "sparse_lower_count": 10
+        },
+        {
+          "epoch": 1000000,
+          "mean_sparse_minus_comparator": -1.0477337121963501,
+          "sample_sd": 0.9657858030037507,
+          "ci_low": -1.738615256063507,
+          "ci_high": -0.3568521683291932,
+          "sparse_lower_count": 10
+        },
+        {
+          "epoch": 3000000,
+          "mean_sparse_minus_comparator": -1.007853662967682,
+          "sample_sd": 0.692423596690389,
+          "ci_low": -1.503183664717198,
+          "ci_high": -0.512523661218166,
+          "sparse_lower_count": 10
+        }
+      ],
+      "legacy_validation_current_unweighted_mse": [
+        {
+          "epoch": 100000,
+          "mean_sparse_minus_comparator": 0.0005311788989014791,
+          "sample_sd": 0.0005345040159551986,
+          "ci_low": 0.00014881775981887344,
+          "ci_high": 0.0009135400379840846,
+          "sparse_lower_count": 2
+        },
+        {
+          "epoch": 500000,
+          "mean_sparse_minus_comparator": 9.69843124819038e-05,
+          "sample_sd": 5.6103718384086824e-05,
+          "ci_low": 5.685013008521395e-05,
+          "ci_high": 0.00013711849487859365,
+          "sparse_lower_count": 1
+        },
+        {
+          "epoch": 1000000,
+          "mean_sparse_minus_comparator": 6.146463360242445e-05,
+          "sample_sd": 3.2377758401464146e-05,
+          "ci_low": 3.830298053008737e-05,
+          "ci_high": 8.462628667476154e-05,
+          "sparse_lower_count": 0
+        },
+        {
+          "epoch": 3000000,
+          "mean_sparse_minus_comparator": 2.4980205697439877e-05,
+          "sample_sd": 1.3069575871278172e-05,
+          "ci_low": 1.563079433981347e-05,
+          "ci_high": 3.432961705506628e-05,
+          "sparse_lower_count": 0
+        }
+      ]
+    },
+    "neural_sigmoid_both": {
+      "potential_current_rmse_100pt_0_to_1p8": [
+        {
+          "epoch": 100000,
+          "mean_sparse_minus_comparator": -0.5641000747680665,
+          "sample_sd": 0.7961806001235503,
+          "ci_low": -1.1336533654663163,
+          "ci_high": 0.0054532159301834415,
+          "sparse_lower_count": 9
+        },
+        {
+          "epoch": 500000,
+          "mean_sparse_minus_comparator": 0.01330946683883667,
+          "sample_sd": 0.0958175228907004,
+          "ci_low": -0.05523425987402811,
+          "ci_high": 0.08185319355170145,
+          "sparse_lower_count": 4
+        },
+        {
+          "epoch": 1000000,
+          "mean_sparse_minus_comparator": 0.004645609855651855,
+          "sample_sd": 0.07483734944123467,
+          "ci_low": -0.04888980489167522,
+          "ci_high": 0.058181024602978935,
+          "sparse_lower_count": 3
+        },
+        {
+          "epoch": 3000000,
+          "mean_sparse_minus_comparator": -0.046431434154510495,
+          "sample_sd": 0.08342483432588588,
+          "ci_low": -0.10610996551899152,
+          "ci_high": 0.013247097209970526,
+          "sparse_lower_count": 6
+        }
+      ],
+      "legacy_validation_current_unweighted_mse": [
+        {
+          "epoch": 100000,
+          "mean_sparse_minus_comparator": -0.0007255078501267625,
+          "sample_sd": 0.0008694717510143641,
+          "ci_low": -0.001347490471761294,
+          "ci_high": -0.00010352522849223092,
+          "sparse_lower_count": 8
+        },
+        {
+          "epoch": 500000,
+          "mean_sparse_minus_comparator": -0.00014784865499158125,
+          "sample_sd": 0.00010454409771838912,
+          "ci_low": -0.0002226349972729029,
+          "ci_high": -7.306231271025958e-05,
+          "sparse_lower_count": 9
+        },
+        {
+          "epoch": 1000000,
+          "mean_sparse_minus_comparator": -0.00011243036902409845,
+          "sample_sd": 4.45242318444264e-05,
+          "ci_low": -0.00014428108575704785,
+          "ci_high": -8.057965229114905e-05,
+          "sparse_lower_count": 10
+        },
+        {
+          "epoch": 3000000,
+          "mean_sparse_minus_comparator": -8.281690510817239e-05,
+          "sample_sd": 5.403160711216472e-05,
+          "ci_low": -0.0001214687883965531,
+          "ci_high": -4.4165021819791675e-05,
+          "sparse_lower_count": 10
+        }
+      ]
+    },
+    "nonlinear_tanh_sigmoid_both": {
+      "potential_current_rmse_100pt_0_to_1p8": [
+        {
+          "epoch": 100000,
+          "mean_sparse_minus_comparator": 0.28643866777420046,
+          "sample_sd": 0.3386540688560321,
+          "ci_low": 0.044180140882972924,
+          "ci_high": 0.528697194665428,
+          "sparse_lower_count": 3
+        },
+        {
+          "epoch": 500000,
+          "mean_sparse_minus_comparator": -0.07320356369018555,
+          "sample_sd": 0.04149899039069453,
+          "ci_low": -0.10289015305697913,
+          "ci_high": -0.043516974323391966,
+          "sparse_lower_count": 10
+        },
+        {
+          "epoch": 1000000,
+          "mean_sparse_minus_comparator": -0.02843397855758667,
+          "sample_sd": 0.02675488890426095,
+          "ci_low": -0.04757327310372765,
+          "ci_high": -0.009294684011445693,
+          "sparse_lower_count": 9
+        },
+        {
+          "epoch": 3000000,
+          "mean_sparse_minus_comparator": 0.002511286735534668,
+          "sample_sd": 0.03541236493024277,
+          "ci_low": -0.022821193074067873,
+          "ci_high": 0.027843766545137212,
+          "sparse_lower_count": 4
+        }
+      ],
+      "legacy_validation_current_unweighted_mse": [
+        {
+          "epoch": 100000,
+          "mean_sparse_minus_comparator": 0.001046088119203757,
+          "sample_sd": 0.0005008051470638403,
+          "ci_low": 0.0006878336987059846,
+          "ci_high": 0.0014043425397015294,
+          "sparse_lower_count": 0
+        },
+        {
+          "epoch": 500000,
+          "mean_sparse_minus_comparator": 0.00015929775462219755,
+          "sample_sd": 5.11964867093367e-05,
+          "ci_low": 0.0001226739942932382,
+          "ci_high": 0.0001959215149511569,
+          "sparse_lower_count": 0
+        },
+        {
+          "epoch": 1000000,
+          "mean_sparse_minus_comparator": 5.794777472536744e-05,
+          "sample_sd": 8.171640185459219e-05,
+          "ci_low": -5.086176723891094e-07,
+          "ci_high": 0.000116404167123124,
+          "sparse_lower_count": 1
+        },
+        {
+          "epoch": 3000000,
+          "mean_sparse_minus_comparator": 4.206039018624454e-05,
+          "sample_sd": 1.1671960912647333e-05,
+          "ci_low": 3.371077234116261e-05,
+          "ci_high": 5.041000803132647e-05,
+          "sparse_lower_count": 0
+        }
+      ]
+    }
+  },
+  "sparse_constraint_statistics_3m": {
+    "mean_gate_probability_across_seed_network_pairs": 0.19766099623271396,
+    "maximum_single_neuron_mean_gate_probability": 0.27824923396110535,
+    "seed_network_pairs_with_any_neuron_over_025": 0.4,
+    "mean_gate_mass_per_input_across_seed_network_pairs": 3.1625759601593018,
+    "mean_fraction_inputs_below_coverage_floor": 0.00022078862925159877,
+    "max_fraction_inputs_below_coverage_floor": 0.0036223134957253933
+  },
+  "potential_curve_rmse_max_abs_error": 1.6425402171726944e-07
+}
