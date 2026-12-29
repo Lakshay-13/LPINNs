@@ -2,7 +2,7 @@
 
 Run with --workers 8 --steps 400 --warmup 20 --repeats 2 in the campaign
 workspace. Requires the local complex_3d_gate_campaign module, both NeXDE
-3D adapters, the NeXDE checkout with FourierGatedMLP, and the T7 reference
+3D adapters, the NeXDE checkout with FourierGatedMLP, and the local reference
 trajectories. Output snapshots are for the pilot only, without sampler state.
 """
 
@@ -35,7 +35,7 @@ def _initialize(barrier):
     _barrier = barrier
 
 
-def _build(equation, method, seed, reference, hard, source):
+def _build(equation, method, seed, reference, hard, source, *, sampler=None):
     """Fresh matching initial parameters and independent RNG streams for each pair."""
     Fourier, Term, Trainer, field, left, right, _, version = fourier._nexde_modules(source)
     campaign.seed_worker(seed)
@@ -64,6 +64,8 @@ def _build(equation, method, seed, reference, hard, source):
     model = Model((4, campaign.HIDDEN_WIDTH, campaign.HIDDEN_WIDTH, dim), **options)
     pde_rng, ic_rng, bc_rng = [np.random.default_rng(seed ^ mask)
                                for mask in (0x31415926, 0x27182818, 0xC0FFEE)]
+    if sampler is not None:
+        sampler.update(pde=pde_rng, periodic=bc_rng, initial=ic_rng)
     job = dict(method=method, equation=equation, seed=seed)
 
     def sample():
@@ -163,7 +165,7 @@ def main():
         for seed in seeds:
             if not campaign.reference_path(equation, seed).is_file():
                 raise FileNotFoundError(campaign.reference_path(equation, seed))
-    out = campaign.T7_ROOT / datetime.now().strftime("hard_ic_pilot_%Y%m%d_%H%M%S")
+    out = campaign.PROJECT_ROOT / datetime.now().strftime("hard_ic_pilot_%Y%m%d_%H%M%S")
     out.mkdir(exist_ok=False)
     print(out, flush=True)
     context = mp.get_context("spawn")

@@ -54,7 +54,7 @@ class _BoundInitial:
 
     def __init__(self, grid, points, keys):
         if any(key.count(3) > 1 for key in keys):
-            raise ValueError("This pilot supports first-order time derivatives only")
+            raise ValueError("This constraint supports first-order time derivatives only")
         self.channels = grid.channels
         self.spatial = [i for i, key in enumerate(keys) if 3 not in key]
         self.time = [i for i, key in enumerate(keys) if 3 in key]
@@ -104,4 +104,4 @@ class PeriodicInitialMixin:
         return self._bind_initial(points.tobytes(), points.dtype, plan.keys)
 
     def _checkpoint_spec(self):
-        raise NotImplementedError("Pilot models need the external initial grid to reload")
+        raise NotImplementedError("Use the hard IC campaign checkpoint with its initial grid")
